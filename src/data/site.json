@@ -1,0 +1,255 @@
+{
+  "folder": "DigitalProducts",
+  "slug": "digital-products",
+  "brand": "MODULO",
+  "niche": "Digital products",
+  "slogan": "Make your next move.",
+  "line": "Templates, tools, and learning for ambitious ideas.",
+  "about": "Modulo is a fictional digital store for creators and small teams who want a smarter starting point.",
+  "tone": "tech",
+  "colors": [
+    "#f1f0fb",
+    "#242043",
+    "#7564d8",
+    "#e5e1fb"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Templates",
+      "slug": "templates",
+      "image": "/media/category-0.svg",
+      "description": "Explore our templates edit."
+    },
+    {
+      "name": "Courses",
+      "slug": "courses",
+      "image": "/media/category-1.svg",
+      "description": "Explore our courses edit."
+    },
+    {
+      "name": "Software",
+      "slug": "software",
+      "image": "/media/category-2.svg",
+      "description": "Explore our software edit."
+    },
+    {
+      "name": "Design Assets",
+      "slug": "design-assets",
+      "image": "/media/category-3.svg",
+      "description": "Explore our design assets edit."
+    },
+    {
+      "name": "Guides",
+      "slug": "guides",
+      "image": "/media/category-4.svg",
+      "description": "Explore our guides edit."
+    },
+    {
+      "name": "Memberships",
+      "slug": "memberships",
+      "image": "/media/category-5.svg",
+      "description": "Explore our memberships edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Portfolio Starter Kit",
+      "slug": "portfolio-starter-kit",
+      "category": "templates",
+      "price": 49,
+      "oldPrice": 59,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered portfolio starter kit for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Shop Launch Template",
+      "slug": "shop-launch-template",
+      "category": "templates",
+      "price": 79,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered shop launch template for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Product Design Essentials",
+      "slug": "product-design-essentials",
+      "category": "courses",
+      "price": 129,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered product design essentials for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Build Better Websites",
+      "slug": "build-better-websites",
+      "category": "courses",
+      "price": 149,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered build better websites for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Focus Timer App",
+      "slug": "focus-timer-app",
+      "category": "software",
+      "price": 24,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered focus timer app for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Creator Dashboard",
+      "slug": "creator-dashboard",
+      "category": "software",
+      "price": 59,
+      "oldPrice": 71,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered creator dashboard for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Icon System Pack",
+      "slug": "icon-system-pack",
+      "category": "design-assets",
+      "price": 39,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered icon system pack for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Social Post Library",
+      "slug": "social-post-library",
+      "category": "design-assets",
+      "price": 29,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered social post library for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Freelance Pricing Guide",
+      "slug": "freelance-pricing-guide",
+      "category": "guides",
+      "price": 19,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered freelance pricing guide for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Small Business Playbook",
+      "slug": "small-business-playbook",
+      "category": "guides",
+      "price": 35,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered small business playbook for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Studio Membership",
+      "slug": "studio-membership",
+      "category": "memberships",
+      "price": 99,
+      "oldPrice": 119,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered studio membership for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Learning Library Access",
+      "slug": "learning-library-access",
+      "category": "memberships",
+      "price": 89,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered learning library access for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
